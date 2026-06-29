@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>TP JavaScript</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+padding:20px;
+}
+
+button{
+padding:10px;
+margin:5px;
+}
+
+.ejercicio{
+display:none;
+margin-top:30px;
+}
+
+input,select{
+padding:10px;
+margin:5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Ejercicios JavaScript</h1>
+
+<button onclick="mostrar(1)">1</button>
+<button onclick="mostrar(2)">2</button>
+<button onclick="mostrar(3)">3</button>
+<button onclick="mostrar(4)">4</button>
+<button onclick="mostrar(5)">5</button>
+<button onclick="mostrar(6)">6</button>
+<button onclick="mostrar(7)">7</button>
+<button onclick="mostrar(8)">8</button>
+<button onclick="mostrar(9)">9</button>
+<button onclick="mostrar(10)">10</button>
+
+
+<div id="ej1" class="ejercicio">
+
+<h2>Ejercicio 1</h2>
+
+<input type="number" id="num1">
+
+<button onclick="ej1()">
+
+Calcular
+
+</button>
+
+</div>
+
+
+
+<div id="ej2" class="ejercicio">
+
+<h2>Ejercicio 2</h2>
+
+<input type="number" id="n1">
+
+<input type="number" id="n2">
+
+<input type="number" id="n3">
+
+<button onclick="ej2()">
+
+Calcular
+
+</button>
+
+</div>
+
+
+
+<div id="ej3" class="ejercicio">
+
+<h2>Ejercicio 3</h2>
+
+<input type="number"
+id="presupuesto">
+
+<button onclick="ej3()">
+
+Calcular
+
+</button>
+
+</div>
+
+
+
+<div id="ej4" class="ejercicio">
+
+<h2>Ejercicio 4</h2>
+
+<input type="number"
+id="pieza">
+
+<button onclick="ej4()">
+
+Ingresar
+
+</button>
+
+</div>
+
+
+
+<div id="ej5" class="ejercicio">
+
+<h2>Ejercicio 5</h2>
+
+<input type="number"
+id="celsius">
+
+<button onclick="ej5()">
+
+Convertir
+
+</button>
+
+</div>
+
+
+
+<div id="ej6" class="ejercicio">
+
+<h2>Ejercicio 6</h2>
+
+<input type="number"
+id="factorial">
+
+<button onclick="ej6()">
+
+Calcular
+
+</button>
+
+</div>
+
+
+
+<div id="ej7" class="ejercicio">
+
+<h2>Ejercicio 7</h2>
+
+<button onclick="ej7()">
+
+Mostrar
+
+</button>
+
+</div>
+
+
+
+<div id="ej8" class="ejercicio">
+
+<h2>Ejercicio 8</h2>
+
+<input type="number"
+id="juego">
+
+<button onclick="ej8()">
+
+Intentar
+
+</button>
+
+</div>
+
+
+
+<div id="ej9" class="ejercicio">
+
+<h2>Ejercicio 9</h2>
+
+<input type="number"
+id="peso">
+
+<button onclick="ej9()">
+
+Agregar
+
+</button>
+
+</div>
+
+
+
+<div id="ej10" class="ejercicio">
+
+<h2>Ejercicio 10</h2>
+
+<input type="number"
+id="precio">
+
+<select id="cliente">
+
+<option>
+No Jubilado
+</option>
+
+<option>
+Jubilado
+</option>
+
+</select>
+
+<button onclick="ej10()">
+
+Agregar
+
+</button>
+
+</div>
+
+
+
+<script>
+
+function mostrar(n){
+
+document
+.querySelectorAll(".ejercicio")
+.forEach(
+
+e=>e.style.display=
+"none"
+
+);
+
+document
+.getElementById(
+"ej"+n
+)
+.style.display=
+"block";
+
+}
+
+</script>
+
+
+<script src="script.js"></script>
+<script src="script2.js"></script>
+<script src="script3.js"></script>
+<script src="script4.js"></script>
+<script src="script5.js"></script>
+<script src="script6.js"></script>
+<script src="script7.js"></script>
+<script src="script8.js"></script>
+<script src="script9.js"></script>
+<script src="script10.js"></script>
+
+</body>
+
+</html>
